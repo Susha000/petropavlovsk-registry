@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реестр получателей бюджетных средств г. Петропавловск</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Собственные стили -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <div id="navbar-container"></div>
+
+    <!-- Hero -->
+    <section class="hero-section">
+        <div class="container">
+            <span class="hero-badge"><i class="bi bi-shield-check me-1"></i>Государственная информационная система</span>
+            <h1>Реестр получателей бюджетных средств<br>города Петропавловск</h1>
+            <p class="lead">
+                Информационная система для учёта организаций, финансируемых из государственного бюджета
+                Северо-Казахстанской области. Система обеспечивает прозрачность распределения
+                бюджетных средств среди школ, медицинских, культурных и иных учреждений города.
+            </p>
+            <a href="registry.html" class="btn btn-lg btn-light fw-bold mt-2">
+                <i class="bi bi-search me-1"></i> Перейти к реестру организаций
+            </a>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <div class="demo-notice">
+            <i class="bi bi-info-circle me-1"></i>
+            Данные о суммах финансирования в данной системе являются <strong>учебным демонстрационным примером</strong>
+            и подготовлены в рамках производственной практики.
+        </div>
+
+        <!-- Поиск -->
+        <div class="section-card">
+            <h5 class="section-title"><i class="bi bi-search me-2"></i>Быстрый поиск по организациям</h5>
+            <form id="quick-search-form" class="row g-2">
+                <div class="col-12 col-md-9">
+                    <input type="text" id="quick-search-input" class="form-control form-control-lg"
+                           placeholder="Введите название организации, БИН или адрес...">
+                </div>
+                <div class="col-12 col-md-3">
+                    <button type="submit" class="btn btn-gov-primary btn-lg w-100">
+                        <i class="bi bi-search me-1"></i>Найти
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Статистика -->
+        <h5 class="section-title mt-4"><i class="bi bi-graph-up me-2"></i>Общая статистика по городу</h5>
+        <div class="row g-3 mb-4" id="stats-container">
+            <div class="col-12 text-center py-4">
+                <div class="loader"></div>
+            </div>
+        </div>
+
+        <!-- Категории -->
+        <div class="section-card">
+            <h5 class="section-title"><i class="bi bi-grid-3x3-gap me-2"></i>Организации по категориям</h5>
+            <div class="row g-3" id="categories-container">
+                <div class="col-12 text-center py-4">
+                    <div class="loader"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- О проекте -->
+        <div class="section-card">
+            <h5 class="section-title"><i class="bi bi-info-circle me-2"></i>О проекте</h5>
+            <p>
+                Информационная система «Реестр получателей бюджетных средств города Петропавловск» создана
+                в рамках производственной практики для демонстрации работы связки
+                <strong>сайт ↔ Supabase / PostgreSQL ↔ хостинг (GitHub Pages / Vercel)</strong>.
+            </p>
+            <p class="mb-0">
+                Система позволяет вести учёт организаций города, финансируемых из республиканского, областного
+                и местного бюджетов: школ, колледжей, детских садов, больниц, поликлиник, университетов,
+                библиотек, музеев, спортивных школ, домов культуры, государственных учреждений и коммунальных
+                предприятий.
+            </p>
+        </div>
+
+    </div>
+
+    <div id="footer-container"></div>
+
+    <!-- Скрипты -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
